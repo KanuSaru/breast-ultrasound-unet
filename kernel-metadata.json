@@ -1,0 +1,13 @@
+{
+  "id": "KAGGLE_USERNAME/busi-unet-clean-protocol",
+  "title": "BUSI U-Net: clean protocol",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["aryashah2k/breast-ultrasound-images-dataset"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

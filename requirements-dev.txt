@@ -1,0 +1,4 @@
+# The tests check the data split, masks and metrics; they don't need a Keras backend.
+numpy
+opencv-python-headless
+pytest

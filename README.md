@@ -1,0 +1,73 @@
+# breast-ultrasound-unet
+
+[![tests](https://github.com/KanuSaru/breast-ultrasound-unet/actions/workflows/tests.yml/badge.svg)](https://github.com/KanuSaru/breast-ultrasound-unet/actions/workflows/tests.yml)
+
+A U-Net that outlines breast tumors in ultrasound images, trained on the public BUSI dataset. It's the model behind:
+
+- E. F. Donado-Fonseca, book chapter (2024): [doi:10.17081/r.book.2025.01.16118](https://doi.org/10.17081/r.book.2025.01.16118)
+- E. F. Donado-Fonseca, journal article (2026): [doi:10.22490/25394088.10453](https://doi.org/10.22490/25394088.10453)
+
+This repository keeps the published notebook as it was and adds a re-run of the same model under a stricter evaluation, so both sets of numbers can be read side by side.
+
+## Two versions
+
+| | Published notebook ([`notebooks/original.ipynb`](notebooks/original.ipynb)) | Re-run ([`train.py`](train.py)) |
+| --- | --- | --- |
+| Model | U-Net, 16 base filters, average pooling, dropout 0.1, 256×256 input | same |
+| Training | Adam, binary cross-entropy, up to 75 epochs, early stopping after 15 without improvement | same |
+| Split | 80 / 20, in the order Python's `set()` returns the files, which changes between runs | 70 / 15 / 15 train / validation / test, by class, with a fixed seed |
+| Early stopping watches | the test set | the validation set; the test set is used once, at the end |
+| Images with two tumor masks | only the first mask | the union of all masks |
+| Reported | pixel accuracy | Dice and IoU per image, with pixel accuracy for comparison |
+
+Why those changes matter:
+
+- **Stopping on the test set** picks the epoch that happens to do best on those same images, so the test score comes out optimistic.
+- **Pixel accuracy** is dominated by background: most of each image isn't tumor, so a model that draws the outline poorly can still score above 90 %. Dice and IoU measure how much the predicted and true tumor areas overlap.
+- **A split that changes between runs** means a result can't be reproduced exactly.
+
+## Results
+
+| | Published notebook | Re-run |
+| --- | --- | --- |
+| Pixel accuracy | 94.9 % (on the images used for early stopping) | pending |
+| Dice | not measured | pending |
+| IoU | not measured | pending |
+
+## Data
+
+[BUSI](https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset): 780 breast ultrasound images from Baheya Hospital (Cairo) with tumor masks drawn by radiologists. Like the original, this uses the benign (437) and malignant (210) images; the normal ones have no tumor to outline. The images aren't included here; download them from Kaggle.
+
+> Al-Dhabyani W, Gomaa M, Khaled H, Fahmy A. Dataset of breast ultrasound images. *Data in Brief* 28 (2020) 104863. [doi:10.1016/j.dib.2019.104863](https://doi.org/10.1016/j.dib.2019.104863)
+
+## Run it
+
+On Kaggle, with a free GPU, using the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli):
+
+```bash
+kaggle kernels push --accelerator NvidiaTeslaT4   # uploads train.py with kernel-metadata.json and runs it
+kaggle kernels status <user>/busi-unet-clean-protocol
+kaggle kernels output <user>/busi-unet-clean-protocol -p outputs/
+```
+
+Or locally, with the dataset unpacked and any Keras 3 backend:
+
+```bash
+pip install -r requirements.txt
+python train.py --data path/to/Dataset_BUSI_with_GT --out outputs/
+```
+
+It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+They check the parts that don't need a GPU on a small fake dataset: that every image is found with all of its masks, that the split is stratified, complete, has no overlap and doesn't depend on file order, that masks are merged, and that Dice and IoU give the right values.
+
+## License
+
+MIT for the code. BUSI has its own terms; see the dataset page.

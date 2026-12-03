@@ -1,0 +1,6 @@
+# Training (Kaggle's image already has these)
+keras>=3
+tensorflow  # or another Keras backend, e.g. KERAS_BACKEND=jax with jax[cpu]
+numpy
+opencv-python-headless
+matplotlib
