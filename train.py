@@ -16,7 +16,7 @@ measured:
   Pixel accuracy is also reported, only to compare with the original, since most
   pixels are background and it stays high even when the tumor outline is poor.
 
-Run on Kaggle (see kaggle/README) or locally with the dataset unpacked:
+Run on Kaggle (see README.md) or locally with the dataset unpacked:
 
     python train.py --data path/to/Dataset_BUSI_with_GT --out outputs/
 """

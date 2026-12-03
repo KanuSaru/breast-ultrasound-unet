@@ -1,0 +1,2150 @@
+{
+  "seed": 42,
+  "size": 256,
+  "best_epoch": 38,
+  "epochs_run": 53,
+  "split": {
+    "train": [
+      "benign (353).png",
+      "benign (104).png",
+      "benign (331).png",
+      "benign (53).png",
+      "benign (118).png",
+      "benign (294).png",
+      "benign (346).png",
+      "benign (205).png",
+      "benign (411).png",
+      "benign (250).png",
+      "benign (378).png",
+      "benign (66).png",
+      "benign (416).png",
+      "benign (189).png",
+      "benign (436).png",
+      "benign (399).png",
+      "benign (154).png",
+      "benign (323).png",
+      "benign (380).png",
+      "benign (75).png",
+      "benign (388).png",
+      "benign (6).png",
+      "benign (20).png",
+      "benign (41).png",
+      "benign (226).png",
+      "benign (157).png",
+      "benign (348).png",
+      "benign (101).png",
+      "benign (329).png",
+      "benign (295).png",
+      "benign (97).png",
+      "benign (46).png",
+      "benign (188).png",
+      "benign (366).png",
+      "benign (237).png",
+      "benign (281).png",
+      "benign (146).png",
+      "benign (391).png",
+      "benign (332).png",
+      "benign (405).png",
+      "benign (318).png",
+      "benign (55).png",
+      "benign (319).png",
+      "benign (82).png",
+      "benign (267).png",
+      "benign (177).png",
+      "benign (76).png",
+      "benign (200).png",
+      "benign (315).png",
+      "benign (249).png",
+      "benign (136).png",
+      "benign (43).png",
+      "benign (410).png",
+      "benign (343).png",
+      "benign (117).png",
+      "benign (91).png",
+      "benign (215).png",
+      "benign (345).png",
+      "benign (190).png",
+      "benign (326).png",
+      "benign (293).png",
+      "benign (48).png",
+      "benign (238).png",
+      "benign (287).png",
+      "benign (398).png",
+      "benign (79).png",
+      "benign (27).png",
+      "benign (204).png",
+      "benign (296).png",
+      "benign (321).png",
+      "benign (110).png",
+      "benign (159).png",
+      "benign (58).png",
+      "benign (68).png",
+      "benign (333).png",
+      "benign (278).png",
+      "benign (262).png",
+      "benign (374).png",
+      "benign (211).png",
+      "benign (371).png",
+      "benign (423).png",
+      "benign (349).png",
+      "benign (29).png",
+      "benign (227).png",
+      "benign (24).png",
+      "benign (72).png",
+      "benign (40).png",
+      "benign (273).png",
+      "benign (372).png",
+      "benign (394).png",
+      "benign (240).png",
+      "benign (183).png",
+      "benign (171).png",
+      "benign (139).png",
+      "benign (358).png",
+      "benign (129).png",
+      "benign (245).png",
+      "benign (163).png",
+      "benign (178).png",
+      "benign (279).png",
+      "benign (161).png",
+      "benign (142).png",
+      "benign (186).png",
+      "benign (339).png",
+      "benign (280).png",
+      "benign (185).png",
+      "benign (194).png",
+      "benign (408).png",
+      "benign (2).png",
+      "benign (169).png",
+      "benign (341).png",
+      "benign (105).png",
+      "benign (277).png",
+      "benign (387).png",
+      "benign (303).png",
+      "benign (356).png",
+      "benign (406).png",
+      "benign (283).png",
+      "benign (127).png",
+      "benign (199).png",
+      "benign (320).png",
+      "benign (272).png",
+      "benign (138).png",
+      "benign (3).png",
+      "benign (288).png",
+      "benign (286).png",
+      "benign (212).png",
+      "benign (360).png",
+      "benign (83).png",
+      "benign (220).png",
+      "benign (429).png",
+      "benign (336).png",
+      "benign (242).png",
+      "benign (430).png",
+      "benign (415).png",
+      "benign (263).png",
+      "benign (254).png",
+      "benign (389).png",
+      "benign (234).png",
+      "benign (156).png",
+      "benign (209).png",
+      "benign (301).png",
+      "benign (379).png",
+      "benign (350).png",
+      "benign (314).png",
+      "benign (130).png",
+      "benign (160).png",
+      "benign (403).png",
+      "benign (162).png",
+      "benign (19).png",
+      "benign (427).png",
+      "benign (13).png",
+      "benign (23).png",
+      "benign (113).png",
+      "benign (382).png",
+      "benign (153).png",
+      "benign (247).png",
+      "benign (395).png",
+      "benign (261).png",
+      "benign (231).png",
+      "benign (51).png",
+      "benign (8).png",
+      "benign (45).png",
+      "benign (12).png",
+      "benign (134).png",
+      "benign (223).png",
+      "benign (120).png",
+      "benign (206).png",
+      "benign (187).png",
+      "benign (361).png",
+      "benign (264).png",
+      "benign (401).png",
+      "benign (233).png",
+      "benign (197).png",
+      "benign (4).png",
+      "benign (196).png",
+      "benign (362).png",
+      "benign (140).png",
+      "benign (357).png",
+      "benign (282).png",
+      "benign (268).png",
+      "benign (402).png",
+      "benign (172).png",
+      "benign (63).png",
+      "benign (291).png",
+      "benign (347).png",
+      "benign (239).png",
+      "benign (56).png",
+      "benign (418).png",
+      "benign (52).png",
+      "benign (31).png",
+      "benign (435).png",
+      "benign (15).png",
+      "benign (148).png",
+      "benign (49).png",
+      "benign (100).png",
+      "benign (213).png",
+      "benign (93).png",
+      "benign (225).png",
+      "benign (317).png",
+      "benign (255).png",
+      "benign (265).png",
+      "benign (133).png",
+      "benign (99).png",
+      "benign (9).png",
+      "benign (1).png",
+      "benign (421).png",
+      "benign (426).png",
+      "benign (285).png",
+      "benign (432).png",
+      "benign (367).png",
+      "benign (397).png",
+      "benign (108).png",
+      "benign (132).png",
+      "benign (7).png",
+      "benign (26).png",
+      "benign (86).png",
+      "benign (414).png",
+      "benign (98).png",
+      "benign (219).png",
+      "benign (39).png",
+      "benign (141).png",
+      "benign (369).png",
+      "benign (147).png",
+      "benign (50).png",
+      "benign (376).png",
+      "benign (413).png",
+      "benign (42).png",
+      "benign (354).png",
+      "benign (137).png",
+      "benign (95).png",
+      "benign (30).png",
+      "benign (203).png",
+      "benign (419).png",
+      "benign (337).png",
+      "benign (106).png",
+      "benign (114).png",
+      "benign (330).png",
+      "benign (271).png",
+      "benign (54).png",
+      "benign (195).png",
+      "benign (59).png",
+      "benign (228).png",
+      "benign (269).png",
+      "benign (22).png",
+      "benign (11).png",
+      "benign (433).png",
+      "benign (335).png",
+      "benign (184).png",
+      "benign (198).png",
+      "benign (311).png",
+      "benign (122).png",
+      "benign (236).png",
+      "benign (32).png",
+      "benign (310).png",
+      "benign (428).png",
+      "benign (89).png",
+      "benign (150).png",
+      "benign (258).png",
+      "benign (270).png",
+      "benign (85).png",
+      "benign (131).png",
+      "benign (73).png",
+      "benign (69).png",
+      "benign (90).png",
+      "benign (396).png",
+      "benign (60).png",
+      "benign (174).png",
+      "benign (16).png",
+      "benign (38).png",
+      "benign (216).png",
+      "benign (229).png",
+      "benign (241).png",
+      "benign (298).png",
+      "benign (385).png",
+      "benign (111).png",
+      "benign (87).png",
+      "benign (373).png",
+      "benign (424).png",
+      "benign (64).png",
+      "benign (259).png",
+      "benign (78).png",
+      "benign (143).png",
+      "benign (292).png",
+      "benign (257).png",
+      "benign (202).png",
+      "benign (420).png",
+      "benign (364).png",
+      "benign (290).png",
+      "benign (434).png",
+      "benign (208).png",
+      "benign (167).png",
+      "benign (305).png",
+      "benign (165).png",
+      "benign (173).png",
+      "benign (375).png",
+      "benign (207).png",
+      "benign (74).png",
+      "benign (158).png",
+      "benign (276).png",
+      "benign (431).png",
+      "benign (437).png",
+      "benign (246).png",
+      "benign (409).png",
+      "benign (168).png",
+      "benign (201).png",
+      "malignant (150).png",
+      "malignant (120).png",
+      "malignant (155).png",
+      "malignant (46).png",
+      "malignant (187).png",
+      "malignant (95).png",
+      "malignant (197).png",
+      "malignant (34).png",
+      "malignant (96).png",
+      "malignant (203).png",
+      "malignant (147).png",
+      "malignant (163).png",
+      "malignant (16).png",
+      "malignant (58).png",
+      "malignant (104).png",
+      "malignant (79).png",
+      "malignant (205).png",
+      "malignant (67).png",
+      "malignant (109).png",
+      "malignant (55).png",
+      "malignant (36).png",
+      "malignant (196).png",
+      "malignant (153).png",
+      "malignant (61).png",
+      "malignant (99).png",
+      "malignant (59).png",
+      "malignant (65).png",
+      "malignant (133).png",
+      "malignant (151).png",
+      "malignant (179).png",
+      "malignant (17).png",
+      "malignant (27).png",
+      "malignant (189).png",
+      "malignant (77).png",
+      "malignant (137).png",
+      "malignant (93).png",
+      "malignant (60).png",
+      "malignant (188).png",
+      "malignant (88).png",
+      "malignant (97).png",
+      "malignant (98).png",
+      "malignant (138).png",
+      "malignant (142).png",
+      "malignant (64).png",
+      "malignant (103).png",
+      "malignant (83).png",
+      "malignant (90).png",
+      "malignant (8).png",
+      "malignant (210).png",
+      "malignant (76).png",
+      "malignant (143).png",
+      "malignant (206).png",
+      "malignant (105).png",
+      "malignant (131).png",
+      "malignant (149).png",
+      "malignant (126).png",
+      "malignant (190).png",
+      "malignant (139).png",
+      "malignant (182).png",
+      "malignant (38).png",
+      "malignant (63).png",
+      "malignant (47).png",
+      "malignant (24).png",
+      "malignant (201).png",
+      "malignant (52).png",
+      "malignant (185).png",
+      "malignant (192).png",
+      "malignant (74).png",
+      "malignant (159).png",
+      "malignant (40).png",
+      "malignant (167).png",
+      "malignant (37).png",
+      "malignant (148).png",
+      "malignant (94).png",
+      "malignant (89).png",
+      "malignant (116).png",
+      "malignant (48).png",
+      "malignant (141).png",
+      "malignant (87).png",
+      "malignant (124).png",
+      "malignant (119).png",
+      "malignant (41).png",
+      "malignant (130).png",
+      "malignant (111).png",
+      "malignant (42).png",
+      "malignant (71).png",
+      "malignant (170).png",
+      "malignant (39).png",
+      "malignant (23).png",
+      "malignant (169).png",
+      "malignant (19).png",
+      "malignant (57).png",
+      "malignant (152).png",
+      "malignant (161).png",
+      "malignant (165).png",
+      "malignant (146).png",
+      "malignant (75).png",
+      "malignant (3).png",
+      "malignant (129).png",
+      "malignant (31).png",
+      "malignant (171).png",
+      "malignant (92).png",
+      "malignant (45).png",
+      "malignant (5).png",
+      "malignant (56).png",
+      "malignant (195).png",
+      "malignant (72).png",
+      "malignant (21).png",
+      "malignant (28).png",
+      "malignant (35).png",
+      "malignant (49).png",
+      "malignant (84).png",
+      "malignant (200).png",
+      "malignant (70).png",
+      "malignant (135).png",
+      "malignant (22).png",
+      "malignant (113).png",
+      "malignant (100).png",
+      "malignant (118).png",
+      "malignant (13).png",
+      "malignant (194).png",
+      "malignant (44).png",
+      "malignant (112).png",
+      "malignant (26).png",
+      "malignant (177).png",
+      "malignant (140).png",
+      "malignant (172).png",
+      "malignant (14).png",
+      "malignant (20).png",
+      "malignant (122).png",
+      "malignant (53).png",
+      "malignant (204).png",
+      "malignant (12).png",
+      "malignant (78).png",
+      "malignant (154).png",
+      "malignant (115).png",
+      "malignant (202).png",
+      "malignant (157).png",
+      "malignant (156).png",
+      "malignant (1).png",
+      "malignant (128).png",
+      "malignant (162).png",
+      "malignant (6).png",
+      "malignant (7).png",
+      "malignant (208).png",
+      "malignant (73).png",
+      "malignant (54).png"
+    ],
+    "val": [
+      "benign (77).png",
+      "benign (175).png",
+      "benign (80).png",
+      "benign (103).png",
+      "benign (170).png",
+      "benign (312).png",
+      "benign (355).png",
+      "benign (327).png",
+      "benign (425).png",
+      "benign (217).png",
+      "benign (65).png",
+      "benign (306).png",
+      "benign (126).png",
+      "benign (67).png",
+      "benign (260).png",
+      "benign (28).png",
+      "benign (181).png",
+      "benign (386).png",
+      "benign (96).png",
+      "benign (325).png",
+      "benign (316).png",
+      "benign (275).png",
+      "benign (393).png",
+      "benign (164).png",
+      "benign (407).png",
+      "benign (193).png",
+      "benign (313).png",
+      "benign (155).png",
+      "benign (152).png",
+      "benign (359).png",
+      "benign (338).png",
+      "benign (214).png",
+      "benign (70).png",
+      "benign (182).png",
+      "benign (304).png",
+      "benign (34).png",
+      "benign (400).png",
+      "benign (179).png",
+      "benign (176).png",
+      "benign (334).png",
+      "benign (381).png",
+      "benign (21).png",
+      "benign (266).png",
+      "benign (235).png",
+      "benign (253).png",
+      "benign (284).png",
+      "benign (289).png",
+      "benign (180).png",
+      "benign (71).png",
+      "benign (221).png",
+      "benign (84).png",
+      "benign (94).png",
+      "benign (309).png",
+      "benign (324).png",
+      "benign (47).png",
+      "benign (274).png",
+      "benign (125).png",
+      "benign (17).png",
+      "benign (107).png",
+      "benign (351).png",
+      "benign (116).png",
+      "benign (302).png",
+      "benign (92).png",
+      "benign (307).png",
+      "benign (61).png",
+      "benign (18).png",
+      "malignant (18).png",
+      "malignant (125).png",
+      "malignant (85).png",
+      "malignant (66).png",
+      "malignant (32).png",
+      "malignant (108).png",
+      "malignant (106).png",
+      "malignant (30).png",
+      "malignant (207).png",
+      "malignant (209).png",
+      "malignant (25).png",
+      "malignant (184).png",
+      "malignant (10).png",
+      "malignant (191).png",
+      "malignant (158).png",
+      "malignant (50).png",
+      "malignant (186).png",
+      "malignant (2).png",
+      "malignant (144).png",
+      "malignant (193).png",
+      "malignant (127).png",
+      "malignant (121).png",
+      "malignant (62).png",
+      "malignant (132).png",
+      "malignant (91).png",
+      "malignant (123).png",
+      "malignant (199).png",
+      "malignant (166).png",
+      "malignant (160).png",
+      "malignant (114).png",
+      "malignant (80).png",
+      "malignant (81).png"
+    ],
+    "test": [
+      "benign (36).png",
+      "benign (230).png",
+      "benign (224).png",
+      "benign (57).png",
+      "benign (5).png",
+      "benign (192).png",
+      "benign (37).png",
+      "benign (222).png",
+      "benign (365).png",
+      "benign (109).png",
+      "benign (149).png",
+      "benign (417).png",
+      "benign (210).png",
+      "benign (81).png",
+      "benign (412).png",
+      "benign (218).png",
+      "benign (252).png",
+      "benign (124).png",
+      "benign (14).png",
+      "benign (33).png",
+      "benign (251).png",
+      "benign (256).png",
+      "benign (135).png",
+      "benign (342).png",
+      "benign (377).png",
+      "benign (144).png",
+      "benign (145).png",
+      "benign (191).png",
+      "benign (35).png",
+      "benign (300).png",
+      "benign (151).png",
+      "benign (370).png",
+      "benign (363).png",
+      "benign (44).png",
+      "benign (112).png",
+      "benign (25).png",
+      "benign (384).png",
+      "benign (248).png",
+      "benign (119).png",
+      "benign (62).png",
+      "benign (404).png",
+      "benign (340).png",
+      "benign (368).png",
+      "benign (232).png",
+      "benign (123).png",
+      "benign (244).png",
+      "benign (88).png",
+      "benign (328).png",
+      "benign (390).png",
+      "benign (121).png",
+      "benign (243).png",
+      "benign (297).png",
+      "benign (352).png",
+      "benign (166).png",
+      "benign (10).png",
+      "benign (299).png",
+      "benign (383).png",
+      "benign (308).png",
+      "benign (344).png",
+      "benign (392).png",
+      "benign (128).png",
+      "benign (102).png",
+      "benign (115).png",
+      "benign (422).png",
+      "benign (322).png",
+      "malignant (173).png",
+      "malignant (181).png",
+      "malignant (168).png",
+      "malignant (101).png",
+      "malignant (145).png",
+      "malignant (43).png",
+      "malignant (15).png",
+      "malignant (86).png",
+      "malignant (69).png",
+      "malignant (29).png",
+      "malignant (33).png",
+      "malignant (51).png",
+      "malignant (136).png",
+      "malignant (102).png",
+      "malignant (183).png",
+      "malignant (82).png",
+      "malignant (110).png",
+      "malignant (117).png",
+      "malignant (107).png",
+      "malignant (9).png",
+      "malignant (180).png",
+      "malignant (198).png",
+      "malignant (164).png",
+      "malignant (175).png",
+      "malignant (178).png",
+      "malignant (11).png",
+      "malignant (4).png",
+      "malignant (174).png",
+      "malignant (68).png",
+      "malignant (134).png",
+      "malignant (176).png"
+    ]
+  },
+  "keras": "3.13.2",
+  "val": {
+    "threshold": 0.5,
+    "per_image": [
+      {
+        "image": "benign (77).png",
+        "class": "benign",
+        "dice": 0.29865041358293426,
+        "iou": 0.17553735926305014,
+        "pixel_accuracy": 0.9754180908203125
+      },
+      {
+        "image": "benign (175).png",
+        "class": "benign",
+        "dice": 0.9084507042253521,
+        "iou": 0.832258064516129,
+        "pixel_accuracy": 0.99127197265625
+      },
+      {
+        "image": "benign (80).png",
+        "class": "benign",
+        "dice": 0.9385886840432295,
+        "iou": 0.8842836607570675,
+        "pixel_accuracy": 0.97052001953125
+      },
+      {
+        "image": "benign (103).png",
+        "class": "benign",
+        "dice": 0.9660546107459855,
+        "iou": 0.9343381389252949,
+        "pixel_accuracy": 0.9923553466796875
+      },
+      {
+        "image": "benign (170).png",
+        "class": "benign",
+        "dice": 0.7742176785936915,
+        "iou": 0.6316110659072417,
+        "pixel_accuracy": 0.9723663330078125
+      },
+      {
+        "image": "benign (312).png",
+        "class": "benign",
+        "dice": 0.8498679964799062,
+        "iou": 0.7389308304427668,
+        "pixel_accuracy": 0.9609527587890625
+      },
+      {
+        "image": "benign (355).png",
+        "class": "benign",
+        "dice": 0.9611044154705818,
+        "iou": 0.9251212824298671,
+        "pixel_accuracy": 0.989166259765625
+      },
+      {
+        "image": "benign (327).png",
+        "class": "benign",
+        "dice": 0.964909155682223,
+        "iou": 0.9321975563586302,
+        "pixel_accuracy": 0.993988037109375
+      },
+      {
+        "image": "benign (425).png",
+        "class": "benign",
+        "dice": 0.8965231788079471,
+        "iou": 0.8124531132783196,
+        "pixel_accuracy": 0.996185302734375
+      },
+      {
+        "image": "benign (217).png",
+        "class": "benign",
+        "dice": 0.23117446544778433,
+        "iou": 0.1306937631394534,
+        "pixel_accuracy": 0.924285888671875
+      },
+      {
+        "image": "benign (65).png",
+        "class": "benign",
+        "dice": 0.9018282988871225,
+        "iou": 0.821208830980818,
+        "pixel_accuracy": 0.992462158203125
+      },
+      {
+        "image": "benign (306).png",
+        "class": "benign",
+        "dice": 0.6207173716467397,
+        "iou": 0.45002913752913754,
+        "pixel_accuracy": 0.9423980712890625
+      },
+      {
+        "image": "benign (126).png",
+        "class": "benign",
+        "dice": 0.8813559322033898,
+        "iou": 0.7878787878787878,
+        "pixel_accuracy": 0.997222900390625
+      },
+      {
+        "image": "benign (67).png",
+        "class": "benign",
+        "dice": 0.8584584215857813,
+        "iou": 0.7520167796063246,
+        "pixel_accuracy": 0.953094482421875
+      },
+      {
+        "image": "benign (260).png",
+        "class": "benign",
+        "dice": 0.80667638956409,
+        "iou": 0.675991309071157,
+        "pixel_accuracy": 0.9817962646484375
+      },
+      {
+        "image": "benign (28).png",
+        "class": "benign",
+        "dice": 0.04201680672268908,
+        "iou": 0.02145922746781116,
+        "pixel_accuracy": 0.96868896484375
+      },
+      {
+        "image": "benign (181).png",
+        "class": "benign",
+        "dice": 0.8924415854696812,
+        "iou": 0.8057738298599249,
+        "pixel_accuracy": 0.9826507568359375
+      },
+      {
+        "image": "benign (386).png",
+        "class": "benign",
+        "dice": 0.47082414277120516,
+        "iou": 0.30789404668240233,
+        "pixel_accuracy": 0.9597320556640625
+      },
+      {
+        "image": "benign (96).png",
+        "class": "benign",
+        "dice": 0.9539557931072881,
+        "iou": 0.9119650840962317,
+        "pixel_accuracy": 0.9873809814453125
+      },
+      {
+        "image": "benign (325).png",
+        "class": "benign",
+        "dice": 0.9260588657573582,
+        "iou": 0.8622994652406417,
+        "pixel_accuracy": 0.9984283447265625
+      },
+      {
+        "image": "benign (316).png",
+        "class": "benign",
+        "dice": 0.9344652389221172,
+        "iou": 0.8769917914051183,
+        "pixel_accuracy": 0.9533538818359375
+      },
+      {
+        "image": "benign (275).png",
+        "class": "benign",
+        "dice": 0.9283900457084815,
+        "iou": 0.8663507109004739,
+        "pixel_accuracy": 0.995697021484375
+      },
+      {
+        "image": "benign (393).png",
+        "class": "benign",
+        "dice": 0.7581647755303405,
+        "iou": 0.6105196249801367,
+        "pixel_accuracy": 0.8878021240234375
+      },
+      {
+        "image": "benign (164).png",
+        "class": "benign",
+        "dice": 0.7579714205659849,
+        "iou": 0.6102689045298683,
+        "pixel_accuracy": 0.9340972900390625
+      },
+      {
+        "image": "benign (407).png",
+        "class": "benign",
+        "dice": 0.4459279845335911,
+        "iou": 0.2869416475527738,
+        "pixel_accuracy": 0.720123291015625
+      },
+      {
+        "image": "benign (193).png",
+        "class": "benign",
+        "dice": 0.10847814639283834,
+        "iou": 0.05734966592427617,
+        "pixel_accuracy": 0.9741668701171875
+      },
+      {
+        "image": "benign (313).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9786834716796875
+      },
+      {
+        "image": "benign (155).png",
+        "class": "benign",
+        "dice": 0.9493474386247341,
+        "iou": 0.9035788552041152,
+        "pixel_accuracy": 0.9865570068359375
+      },
+      {
+        "image": "benign (152).png",
+        "class": "benign",
+        "dice": 0.884761045987376,
+        "iou": 0.7933376455368694,
+        "pixel_accuracy": 0.9512481689453125
+      },
+      {
+        "image": "benign (359).png",
+        "class": "benign",
+        "dice": 0.4703389830508475,
+        "iou": 0.3074792243767313,
+        "pixel_accuracy": 0.97711181640625
+      },
+      {
+        "image": "benign (338).png",
+        "class": "benign",
+        "dice": 0.6020408163265306,
+        "iou": 0.4306569343065693,
+        "pixel_accuracy": 0.994049072265625
+      },
+      {
+        "image": "benign (214).png",
+        "class": "benign",
+        "dice": 0.8092263334935127,
+        "iou": 0.6795803066989508,
+        "pixel_accuracy": 0.9818267822265625
+      },
+      {
+        "image": "benign (70).png",
+        "class": "benign",
+        "dice": 0.9228418640183346,
+        "iou": 0.8567375886524823,
+        "pixel_accuracy": 0.9984588623046875
+      },
+      {
+        "image": "benign (182).png",
+        "class": "benign",
+        "dice": 0.8239387613082811,
+        "iou": 0.7005917159763314,
+        "pixel_accuracy": 0.9961395263671875
+      },
+      {
+        "image": "benign (304).png",
+        "class": "benign",
+        "dice": 0.005007511266900351,
+        "iou": 0.0025100401606425703,
+        "pixel_accuracy": 0.87872314453125
+      },
+      {
+        "image": "benign (34).png",
+        "class": "benign",
+        "dice": 0.9584487534626038,
+        "iou": 0.9202127659574468,
+        "pixel_accuracy": 0.9956512451171875
+      },
+      {
+        "image": "benign (400).png",
+        "class": "benign",
+        "dice": 0.8266696201129693,
+        "iou": 0.7045497451387578,
+        "pixel_accuracy": 0.8805999755859375
+      },
+      {
+        "image": "benign (179).png",
+        "class": "benign",
+        "dice": 0.29533678756476683,
+        "iou": 0.17325227963525835,
+        "pixel_accuracy": 0.995849609375
+      },
+      {
+        "image": "benign (176).png",
+        "class": "benign",
+        "dice": 0.8057644110275689,
+        "iou": 0.6747114375655824,
+        "pixel_accuracy": 0.995269775390625
+      },
+      {
+        "image": "benign (334).png",
+        "class": "benign",
+        "dice": 0.06674907292954264,
+        "iou": 0.034526854219948847,
+        "pixel_accuracy": 0.976959228515625
+      },
+      {
+        "image": "benign (381).png",
+        "class": "benign",
+        "dice": 0.9193811857403671,
+        "iou": 0.8507913924951094,
+        "pixel_accuracy": 0.9871978759765625
+      },
+      {
+        "image": "benign (21).png",
+        "class": "benign",
+        "dice": 0.9124513618677043,
+        "iou": 0.8389982110912343,
+        "pixel_accuracy": 0.998626708984375
+      },
+      {
+        "image": "benign (266).png",
+        "class": "benign",
+        "dice": 0.7881087919038583,
+        "iou": 0.6503131524008351,
+        "pixel_accuracy": 0.9846649169921875
+      },
+      {
+        "image": "benign (235).png",
+        "class": "benign",
+        "dice": 0.695,
+        "iou": 0.5325670498084292,
+        "pixel_accuracy": 0.960906982421875
+      },
+      {
+        "image": "benign (253).png",
+        "class": "benign",
+        "dice": 0.7247205614764751,
+        "iou": 0.5682837342030167,
+        "pixel_accuracy": 0.9838409423828125
+      },
+      {
+        "image": "benign (284).png",
+        "class": "benign",
+        "dice": 0.8784507622579316,
+        "iou": 0.7832476120499633,
+        "pixel_accuracy": 0.9864959716796875
+      },
+      {
+        "image": "benign (289).png",
+        "class": "benign",
+        "dice": 0.9564125295508275,
+        "iou": 0.9164660908962198,
+        "pixel_accuracy": 0.990997314453125
+      },
+      {
+        "image": "benign (180).png",
+        "class": "benign",
+        "dice": 0.8136378682555445,
+        "iou": 0.6858258928571429,
+        "pixel_accuracy": 0.9914093017578125
+      },
+      {
+        "image": "benign (71).png",
+        "class": "benign",
+        "dice": 0.5542388331814039,
+        "iou": 0.3833543505674653,
+        "pixel_accuracy": 0.9925384521484375
+      },
+      {
+        "image": "benign (221).png",
+        "class": "benign",
+        "dice": 0.010344827586206896,
+        "iou": 0.005199306759098787,
+        "pixel_accuracy": 0.991241455078125
+      },
+      {
+        "image": "benign (84).png",
+        "class": "benign",
+        "dice": 0.6426248464262485,
+        "iou": 0.47343200937067403,
+        "pixel_accuracy": 0.9245452880859375
+      },
+      {
+        "image": "benign (94).png",
+        "class": "benign",
+        "dice": 0.4992092778070638,
+        "iou": 0.33263083948015454,
+        "pixel_accuracy": 0.97100830078125
+      },
+      {
+        "image": "benign (309).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.798919677734375
+      },
+      {
+        "image": "benign (324).png",
+        "class": "benign",
+        "dice": 0.8819875776397516,
+        "iou": 0.7888888888888889,
+        "pixel_accuracy": 0.998260498046875
+      },
+      {
+        "image": "benign (47).png",
+        "class": "benign",
+        "dice": 0.901840490797546,
+        "iou": 0.8212290502793296,
+        "pixel_accuracy": 0.9990234375
+      },
+      {
+        "image": "benign (274).png",
+        "class": "benign",
+        "dice": 0.9295328582739509,
+        "iou": 0.8683431952662722,
+        "pixel_accuracy": 0.980987548828125
+      },
+      {
+        "image": "benign (125).png",
+        "class": "benign",
+        "dice": 0.8936170212765957,
+        "iou": 0.8076923076923077,
+        "pixel_accuracy": 0.997711181640625
+      },
+      {
+        "image": "benign (17).png",
+        "class": "benign",
+        "dice": 0.9055018899622007,
+        "iou": 0.827321565617805,
+        "pixel_accuracy": 0.9965667724609375
+      },
+      {
+        "image": "benign (107).png",
+        "class": "benign",
+        "dice": 0.7332421340629275,
+        "iou": 0.5788336933045356,
+        "pixel_accuracy": 0.9910736083984375
+      },
+      {
+        "image": "benign (351).png",
+        "class": "benign",
+        "dice": 0.810546875,
+        "iou": 0.6814449917898193,
+        "pixel_accuracy": 0.991119384765625
+      },
+      {
+        "image": "benign (116).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9066162109375
+      },
+      {
+        "image": "benign (302).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9709320068359375
+      },
+      {
+        "image": "benign (92).png",
+        "class": "benign",
+        "dice": 0.7017647638765652,
+        "iou": 0.5405528554070473,
+        "pixel_accuracy": 0.9538421630859375
+      },
+      {
+        "image": "benign (307).png",
+        "class": "benign",
+        "dice": 0.8724919093851132,
+        "iou": 0.7738231917336394,
+        "pixel_accuracy": 0.993988037109375
+      },
+      {
+        "image": "benign (61).png",
+        "class": "benign",
+        "dice": 0.5572786393196598,
+        "iou": 0.38626907073509015,
+        "pixel_accuracy": 0.972991943359375
+      },
+      {
+        "image": "benign (18).png",
+        "class": "benign",
+        "dice": 0.9164677804295943,
+        "iou": 0.8458149779735683,
+        "pixel_accuracy": 0.96795654296875
+      },
+      {
+        "image": "malignant (18).png",
+        "class": "malignant",
+        "dice": 0.31390250193448543,
+        "iou": 0.18617102646473918,
+        "pixel_accuracy": 0.9188232421875
+      },
+      {
+        "image": "malignant (125).png",
+        "class": "malignant",
+        "dice": 0.0684610883557636,
+        "iou": 0.03544380490760376,
+        "pixel_accuracy": 0.951416015625
+      },
+      {
+        "image": "malignant (85).png",
+        "class": "malignant",
+        "dice": 0.9252892292651133,
+        "iou": 0.8609658100219847,
+        "pixel_accuracy": 0.972015380859375
+      },
+      {
+        "image": "malignant (66).png",
+        "class": "malignant",
+        "dice": 0.8173431734317343,
+        "iou": 0.6911076443057722,
+        "pixel_accuracy": 0.98187255859375
+      },
+      {
+        "image": "malignant (32).png",
+        "class": "malignant",
+        "dice": 0.782393456736978,
+        "iou": 0.6425667314831183,
+        "pixel_accuracy": 0.93829345703125
+      },
+      {
+        "image": "malignant (108).png",
+        "class": "malignant",
+        "dice": 0.0171021377672209,
+        "iou": 0.008624820316243412,
+        "pixel_accuracy": 0.8421478271484375
+      },
+      {
+        "image": "malignant (106).png",
+        "class": "malignant",
+        "dice": 0.00042744176106005556,
+        "iou": 0.00021376656690893543,
+        "pixel_accuracy": 0.9286346435546875
+      },
+      {
+        "image": "malignant (30).png",
+        "class": "malignant",
+        "dice": 0.826233814974667,
+        "iou": 0.7039168665067945,
+        "pixel_accuracy": 0.91522216796875
+      },
+      {
+        "image": "malignant (207).png",
+        "class": "malignant",
+        "dice": 0.8644313755441839,
+        "iou": 0.7612321764864137,
+        "pixel_accuracy": 0.9729156494140625
+      },
+      {
+        "image": "malignant (209).png",
+        "class": "malignant",
+        "dice": 0.42622133599202394,
+        "iou": 0.2708267342413684,
+        "pixel_accuracy": 0.964874267578125
+      },
+      {
+        "image": "malignant (25).png",
+        "class": "malignant",
+        "dice": 0.8345487947447531,
+        "iou": 0.7160735610222116,
+        "pixel_accuracy": 0.9093017578125
+      },
+      {
+        "image": "malignant (184).png",
+        "class": "malignant",
+        "dice": 0.6565762849048968,
+        "iou": 0.4887335823593204,
+        "pixel_accuracy": 0.870513916015625
+      },
+      {
+        "image": "malignant (10).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9700164794921875
+      },
+      {
+        "image": "malignant (191).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.93328857421875
+      },
+      {
+        "image": "malignant (158).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.750885009765625
+      },
+      {
+        "image": "malignant (50).png",
+        "class": "malignant",
+        "dice": 0.33472052809069386,
+        "iou": 0.20099961221939766,
+        "pixel_accuracy": 0.717041015625
+      },
+      {
+        "image": "malignant (186).png",
+        "class": "malignant",
+        "dice": 0.9220633994554648,
+        "iou": 0.8553966893689955,
+        "pixel_accuracy": 0.951080322265625
+      },
+      {
+        "image": "malignant (2).png",
+        "class": "malignant",
+        "dice": 0.6856758101817969,
+        "iou": 0.5216945830363506,
+        "pixel_accuracy": 0.8361663818359375
+      },
+      {
+        "image": "malignant (144).png",
+        "class": "malignant",
+        "dice": 0.8352299593354979,
+        "iou": 0.7170771312584574,
+        "pixel_accuracy": 0.9202423095703125
+      },
+      {
+        "image": "malignant (193).png",
+        "class": "malignant",
+        "dice": 0.7949066213921901,
+        "iou": 0.6596224288531981,
+        "pixel_accuracy": 0.9815673828125
+      },
+      {
+        "image": "malignant (127).png",
+        "class": "malignant",
+        "dice": 0.9107839012761183,
+        "iou": 0.8361829230610773,
+        "pixel_accuracy": 0.9514617919921875
+      },
+      {
+        "image": "malignant (121).png",
+        "class": "malignant",
+        "dice": 0.8849104859335039,
+        "iou": 0.7935779816513762,
+        "pixel_accuracy": 0.99725341796875
+      },
+      {
+        "image": "malignant (62).png",
+        "class": "malignant",
+        "dice": 0.8306037059175134,
+        "iou": 0.7102841954610509,
+        "pixel_accuracy": 0.956756591796875
+      },
+      {
+        "image": "malignant (132).png",
+        "class": "malignant",
+        "dice": 0.8652745389018444,
+        "iou": 0.7625408687529192,
+        "pixel_accuracy": 0.92242431640625
+      },
+      {
+        "image": "malignant (91).png",
+        "class": "malignant",
+        "dice": 0.10476987447698745,
+        "iou": 0.055280819498410454,
+        "pixel_accuracy": 0.836761474609375
+      },
+      {
+        "image": "malignant (123).png",
+        "class": "malignant",
+        "dice": 0.8518255307808474,
+        "iou": 0.7418955512572534,
+        "pixel_accuracy": 0.9490966796875
+      },
+      {
+        "image": "malignant (199).png",
+        "class": "malignant",
+        "dice": 0.35411942554799697,
+        "iou": 0.21515499425947188,
+        "pixel_accuracy": 0.947845458984375
+      },
+      {
+        "image": "malignant (166).png",
+        "class": "malignant",
+        "dice": 0.5241730279898219,
+        "iou": 0.35517241379310344,
+        "pixel_accuracy": 0.9771728515625
+      },
+      {
+        "image": "malignant (160).png",
+        "class": "malignant",
+        "dice": 0.6978177366932591,
+        "iou": 0.5358833063209076,
+        "pixel_accuracy": 0.8907623291015625
+      },
+      {
+        "image": "malignant (114).png",
+        "class": "malignant",
+        "dice": 0.8842048854552762,
+        "iou": 0.7924437685103658,
+        "pixel_accuracy": 0.9604339599609375
+      },
+      {
+        "image": "malignant (80).png",
+        "class": "malignant",
+        "dice": 0.08322187546440779,
+        "iou": 0.043417584121569236,
+        "pixel_accuracy": 0.9058685302734375
+      },
+      {
+        "image": "malignant (81).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9102020263671875
+      }
+    ],
+    "all": {
+      "dice": {
+        "mean": 0.633610496428632,
+        "std": 0.3361833320434677,
+        "median": 0.8062204002958295,
+        "n": 98
+      },
+      "iou": {
+        "mean": 0.5406929987645656,
+        "std": 0.3199911185715185,
+        "median": 0.6753513733183697,
+        "n": 98
+      },
+      "pixel_accuracy": {
+        "mean": 0.9520260557836416,
+        "std": 0.0577116669365892,
+        "median": 0.9721908569335938,
+        "n": 98
+      }
+    },
+    "benign": {
+      "dice": {
+        "mean": 0.6817666167833308,
+        "std": 0.3143855018929298,
+        "median": 0.8120923716277723,
+        "n": 66
+      },
+      "iou": {
+        "mean": 0.5882638258003188,
+        "std": 0.3069377816781587,
+        "median": 0.6836354423234812,
+        "n": 66
+      },
+      "pixel_accuracy": {
+        "mean": 0.9676696314956202,
+        "std": 0.047237889677501636,
+        "median": 0.983245849609375,
+        "n": 66
+      }
+    },
+    "malignant": {
+      "dice": {
+        "mean": 0.5342884981970657,
+        "std": 0.36232445997820156,
+        "median": 0.691746773437528,
+        "n": 32
+      },
+      "iou": {
+        "mean": 0.44257816800332445,
+        "std": 0.32878765444026053,
+        "median": 0.5287889446786291,
+        "n": 32
+      },
+      "pixel_accuracy": {
+        "mean": 0.9197611808776855,
+        "std": 0.06439926639163557,
+        "median": 0.935791015625,
+        "n": 32
+      }
+    }
+  },
+  "test": {
+    "threshold": 0.5,
+    "per_image": [
+      {
+        "image": "benign (36).png",
+        "class": "benign",
+        "dice": 0.6870293327716046,
+        "iou": 0.523263276111022,
+        "pixel_accuracy": 0.9093170166015625
+      },
+      {
+        "image": "benign (230).png",
+        "class": "benign",
+        "dice": 0.617273673257024,
+        "iou": 0.446417820590006,
+        "pixel_accuracy": 0.943878173828125
+      },
+      {
+        "image": "benign (224).png",
+        "class": "benign",
+        "dice": 0.03954022988505747,
+        "iou": 0.020168855534709193,
+        "pixel_accuracy": 0.87249755859375
+      },
+      {
+        "image": "benign (57).png",
+        "class": "benign",
+        "dice": 0.9066985645933014,
+        "iou": 0.8293216630196937,
+        "pixel_accuracy": 0.99761962890625
+      },
+      {
+        "image": "benign (5).png",
+        "class": "benign",
+        "dice": 0.8812628689087165,
+        "iou": 0.7877300613496933,
+        "pixel_accuracy": 0.9973602294921875
+      },
+      {
+        "image": "benign (192).png",
+        "class": "benign",
+        "dice": 0.933783432874578,
+        "iou": 0.875791524598149,
+        "pixel_accuracy": 0.9961090087890625
+      },
+      {
+        "image": "benign (37).png",
+        "class": "benign",
+        "dice": 0.20588235294117646,
+        "iou": 0.11475409836065574,
+        "pixel_accuracy": 0.953033447265625
+      },
+      {
+        "image": "benign (222).png",
+        "class": "benign",
+        "dice": 0.5370428258830885,
+        "iou": 0.36709401709401707,
+        "pixel_accuracy": 0.9774017333984375
+      },
+      {
+        "image": "benign (365).png",
+        "class": "benign",
+        "dice": 0.9378806333739342,
+        "iou": 0.8830275229357798,
+        "pixel_accuracy": 0.9961090087890625
+      },
+      {
+        "image": "benign (109).png",
+        "class": "benign",
+        "dice": 0.9438055029844228,
+        "iou": 0.8935906271536871,
+        "pixel_accuracy": 0.98822021484375
+      },
+      {
+        "image": "benign (149).png",
+        "class": "benign",
+        "dice": 0.8315816457318637,
+        "iou": 0.711715664765248,
+        "pixel_accuracy": 0.9899749755859375
+      },
+      {
+        "image": "benign (417).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9716033935546875
+      },
+      {
+        "image": "benign (210).png",
+        "class": "benign",
+        "dice": 0.5109201070875018,
+        "iou": 0.343111279333838,
+        "pixel_accuracy": 0.9470367431640625
+      },
+      {
+        "image": "benign (81).png",
+        "class": "benign",
+        "dice": 0.7908927501497903,
+        "iou": 0.6541129831516352,
+        "pixel_accuracy": 0.9946746826171875
+      },
+      {
+        "image": "benign (412).png",
+        "class": "benign",
+        "dice": 0.8322642514651039,
+        "iou": 0.7127162566610702,
+        "pixel_accuracy": 0.8798980712890625
+      },
+      {
+        "image": "benign (218).png",
+        "class": "benign",
+        "dice": 0.6470401523567688,
+        "iou": 0.4782404692082111,
+        "pixel_accuracy": 0.93212890625
+      },
+      {
+        "image": "benign (252).png",
+        "class": "benign",
+        "dice": 0.5857906194339996,
+        "iou": 0.41421774419255525,
+        "pixel_accuracy": 0.936126708984375
+      },
+      {
+        "image": "benign (124).png",
+        "class": "benign",
+        "dice": 0.5665109417260881,
+        "iou": 0.39519725557461405,
+        "pixel_accuracy": 0.9730987548828125
+      },
+      {
+        "image": "benign (14).png",
+        "class": "benign",
+        "dice": 0.8554054054054054,
+        "iou": 0.7473435655253837,
+        "pixel_accuracy": 0.996734619140625
+      },
+      {
+        "image": "benign (33).png",
+        "class": "benign",
+        "dice": 0.9647617790682328,
+        "iou": 0.9319224885262621,
+        "pixel_accuracy": 0.9959259033203125
+      },
+      {
+        "image": "benign (251).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9725494384765625
+      },
+      {
+        "image": "benign (256).png",
+        "class": "benign",
+        "dice": 0.37834085387018396,
+        "iou": 0.23330479452054795,
+        "pixel_accuracy": 0.89068603515625
+      },
+      {
+        "image": "benign (135).png",
+        "class": "benign",
+        "dice": 0.7789553368660106,
+        "iou": 0.6379417234965902,
+        "pixel_accuracy": 0.9910888671875
+      },
+      {
+        "image": "benign (342).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.7598419189453125
+      },
+      {
+        "image": "benign (377).png",
+        "class": "benign",
+        "dice": 0.035202086049543675,
+        "iou": 0.017916390179163903,
+        "pixel_accuracy": 0.9774169921875
+      },
+      {
+        "image": "benign (144).png",
+        "class": "benign",
+        "dice": 0.9002849002849003,
+        "iou": 0.8186528497409327,
+        "pixel_accuracy": 0.9994659423828125
+      },
+      {
+        "image": "benign (145).png",
+        "class": "benign",
+        "dice": 0.6501276906238599,
+        "iou": 0.48162162162162164,
+        "pixel_accuracy": 0.9853668212890625
+      },
+      {
+        "image": "benign (191).png",
+        "class": "benign",
+        "dice": 0.8073485600794439,
+        "iou": 0.6769358867610324,
+        "pixel_accuracy": 0.99407958984375
+      },
+      {
+        "image": "benign (35).png",
+        "class": "benign",
+        "dice": 0.8970189701897019,
+        "iou": 0.8132678132678133,
+        "pixel_accuracy": 0.9976806640625
+      },
+      {
+        "image": "benign (300).png",
+        "class": "benign",
+        "dice": 0.9190098534006248,
+        "iou": 0.8501556247220987,
+        "pixel_accuracy": 0.9845733642578125
+      },
+      {
+        "image": "benign (151).png",
+        "class": "benign",
+        "dice": 0.7680555555555556,
+        "iou": 0.6234498308906427,
+        "pixel_accuracy": 0.994903564453125
+      },
+      {
+        "image": "benign (370).png",
+        "class": "benign",
+        "dice": 0.9303141280239335,
+        "iou": 0.8697077828141576,
+        "pixel_accuracy": 0.9793853759765625
+      },
+      {
+        "image": "benign (363).png",
+        "class": "benign",
+        "dice": 0.5332623736029803,
+        "iou": 0.3635703918722787,
+        "pixel_accuracy": 0.9866180419921875
+      },
+      {
+        "image": "benign (44).png",
+        "class": "benign",
+        "dice": 0.9721749006246451,
+        "iou": 0.9458563535911603,
+        "pixel_accuracy": 0.9992523193359375
+      },
+      {
+        "image": "benign (112).png",
+        "class": "benign",
+        "dice": 0.6641544983513895,
+        "iou": 0.49717912552891397,
+        "pixel_accuracy": 0.9891204833984375
+      },
+      {
+        "image": "benign (25).png",
+        "class": "benign",
+        "dice": 0.8401253918495298,
+        "iou": 0.7243243243243244,
+        "pixel_accuracy": 0.9961090087890625
+      },
+      {
+        "image": "benign (384).png",
+        "class": "benign",
+        "dice": 0.09009009009009009,
+        "iou": 0.04716981132075472,
+        "pixel_accuracy": 0.9090728759765625
+      },
+      {
+        "image": "benign (248).png",
+        "class": "benign",
+        "dice": 0.07866761162296244,
+        "iou": 0.040944300995942456,
+        "pixel_accuracy": 0.8809814453125
+      },
+      {
+        "image": "benign (119).png",
+        "class": "benign",
+        "dice": 0.28208005985783763,
+        "iou": 0.16419860627177701,
+        "pixel_accuracy": 0.941436767578125
+      },
+      {
+        "image": "benign (62).png",
+        "class": "benign",
+        "dice": 0.9486854034451496,
+        "iou": 0.9023801310796826,
+        "pixel_accuracy": 0.9784088134765625
+      },
+      {
+        "image": "benign (404).png",
+        "class": "benign",
+        "dice": 0.8954876273653566,
+        "iou": 0.8107538218239325,
+        "pixel_accuracy": 0.9068756103515625
+      },
+      {
+        "image": "benign (340).png",
+        "class": "benign",
+        "dice": 0.8609613584272202,
+        "iou": 0.7558666817821109,
+        "pixel_accuracy": 0.9342803955078125
+      },
+      {
+        "image": "benign (368).png",
+        "class": "benign",
+        "dice": 0.5978260869565217,
+        "iou": 0.4263565891472868,
+        "pixel_accuracy": 0.98870849609375
+      },
+      {
+        "image": "benign (232).png",
+        "class": "benign",
+        "dice": 0.9256608319750549,
+        "iou": 0.8616094986807388,
+        "pixel_accuracy": 0.9839935302734375
+      },
+      {
+        "image": "benign (123).png",
+        "class": "benign",
+        "dice": 0.9497507746194261,
+        "iou": 0.9043099025141098,
+        "pixel_accuracy": 0.9943084716796875
+      },
+      {
+        "image": "benign (244).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9783477783203125
+      },
+      {
+        "image": "benign (88).png",
+        "class": "benign",
+        "dice": 0.5499548794637102,
+        "iou": 0.3792674253200569,
+        "pixel_accuracy": 0.9467315673828125
+      },
+      {
+        "image": "benign (328).png",
+        "class": "benign",
+        "dice": 0.9248704663212435,
+        "iou": 0.8602409638554217,
+        "pixel_accuracy": 0.999114990234375
+      },
+      {
+        "image": "benign (390).png",
+        "class": "benign",
+        "dice": 0.8649186856953203,
+        "iou": 0.7619883040935672,
+        "pixel_accuracy": 0.9937896728515625
+      },
+      {
+        "image": "benign (121).png",
+        "class": "benign",
+        "dice": 0.9565513716135627,
+        "iou": 0.9167210973220118,
+        "pixel_accuracy": 0.9961090087890625
+      },
+      {
+        "image": "benign (243).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.8952178955078125
+      },
+      {
+        "image": "benign (297).png",
+        "class": "benign",
+        "dice": 0.90927624872579,
+        "iou": 0.8336448598130841,
+        "pixel_accuracy": 0.99456787109375
+      },
+      {
+        "image": "benign (352).png",
+        "class": "benign",
+        "dice": 0.9139865370231862,
+        "iou": 0.8415977961432507,
+        "pixel_accuracy": 0.9982452392578125
+      },
+      {
+        "image": "benign (166).png",
+        "class": "benign",
+        "dice": 0.9006896551724138,
+        "iou": 0.8193224592220828,
+        "pixel_accuracy": 0.997802734375
+      },
+      {
+        "image": "benign (10).png",
+        "class": "benign",
+        "dice": 0.9773143066227589,
+        "iou": 0.9556350626118068,
+        "pixel_accuracy": 0.9962158203125
+      },
+      {
+        "image": "benign (299).png",
+        "class": "benign",
+        "dice": 0.05436496892105019,
+        "iou": 0.027942017928666792,
+        "pixel_accuracy": 0.8444671630859375
+      },
+      {
+        "image": "benign (383).png",
+        "class": "benign",
+        "dice": 0.3409260642270351,
+        "iou": 0.20549178483006977,
+        "pixel_accuracy": 0.946136474609375
+      },
+      {
+        "image": "benign (308).png",
+        "class": "benign",
+        "dice": 0.7173447537473233,
+        "iou": 0.5592654424040067,
+        "pixel_accuracy": 0.991943359375
+      },
+      {
+        "image": "benign (344).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.950927734375
+      },
+      {
+        "image": "benign (392).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.745635986328125
+      },
+      {
+        "image": "benign (128).png",
+        "class": "benign",
+        "dice": 0.12774070543374644,
+        "iou": 0.06822810590631365,
+        "pixel_accuracy": 0.9860382080078125
+      },
+      {
+        "image": "benign (102).png",
+        "class": "benign",
+        "dice": 0.9358042994810971,
+        "iou": 0.8793535803845082,
+        "pixel_accuracy": 0.9933929443359375
+      },
+      {
+        "image": "benign (115).png",
+        "class": "benign",
+        "dice": 0.9117782909930716,
+        "iou": 0.8378607809847198,
+        "pixel_accuracy": 0.9970855712890625
+      },
+      {
+        "image": "benign (422).png",
+        "class": "benign",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.7813873291015625
+      },
+      {
+        "image": "benign (322).png",
+        "class": "benign",
+        "dice": 0.9037776193870278,
+        "iou": 0.8244473342002601,
+        "pixel_accuracy": 0.9979400634765625
+      },
+      {
+        "image": "malignant (173).png",
+        "class": "malignant",
+        "dice": 0.0387177093059446,
+        "iou": 0.019741018154119588,
+        "pixel_accuracy": 0.7643585205078125
+      },
+      {
+        "image": "malignant (181).png",
+        "class": "malignant",
+        "dice": 0.004539865695639837,
+        "iou": 0.0022750971656081147,
+        "pixel_accuracy": 0.678802490234375
+      },
+      {
+        "image": "malignant (168).png",
+        "class": "malignant",
+        "dice": 0.8662478678703666,
+        "iou": 0.7640540143842653,
+        "pixel_accuracy": 0.9509429931640625
+      },
+      {
+        "image": "malignant (101).png",
+        "class": "malignant",
+        "dice": 0.8077820056462501,
+        "iou": 0.6775455575002574,
+        "pixel_accuracy": 0.95220947265625
+      },
+      {
+        "image": "malignant (145).png",
+        "class": "malignant",
+        "dice": 0.7845622119815668,
+        "iou": 0.6454976303317536,
+        "pixel_accuracy": 0.994293212890625
+      },
+      {
+        "image": "malignant (43).png",
+        "class": "malignant",
+        "dice": 0.2097361979874898,
+        "iou": 0.11715379473780155,
+        "pixel_accuracy": 0.556610107421875
+      },
+      {
+        "image": "malignant (15).png",
+        "class": "malignant",
+        "dice": 0.8642666578834689,
+        "iou": 0.7609767414883127,
+        "pixel_accuracy": 0.9371185302734375
+      },
+      {
+        "image": "malignant (86).png",
+        "class": "malignant",
+        "dice": 0.8768238418819634,
+        "iou": 0.7806645783428536,
+        "pixel_accuracy": 0.9455108642578125
+      },
+      {
+        "image": "malignant (69).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.9361724853515625
+      },
+      {
+        "image": "malignant (29).png",
+        "class": "malignant",
+        "dice": 0.8577789894583788,
+        "iou": 0.7509746200970642,
+        "pixel_accuracy": 0.952239990234375
+      },
+      {
+        "image": "malignant (33).png",
+        "class": "malignant",
+        "dice": 0.7208411374084794,
+        "iou": 0.5635274542429285,
+        "pixel_accuracy": 0.899932861328125
+      },
+      {
+        "image": "malignant (51).png",
+        "class": "malignant",
+        "dice": 0.583916083916084,
+        "iou": 0.4123456790123457,
+        "pixel_accuracy": 0.887420654296875
+      },
+      {
+        "image": "malignant (136).png",
+        "class": "malignant",
+        "dice": 0.8227790432801823,
+        "iou": 0.6989164086687306,
+        "pixel_accuracy": 0.97625732421875
+      },
+      {
+        "image": "malignant (102).png",
+        "class": "malignant",
+        "dice": 0.7898731103150992,
+        "iou": 0.6527192454344772,
+        "pixel_accuracy": 0.9471893310546875
+      },
+      {
+        "image": "malignant (183).png",
+        "class": "malignant",
+        "dice": 0.928558062946746,
+        "iou": 0.8666433810688089,
+        "pixel_accuracy": 0.9708709716796875
+      },
+      {
+        "image": "malignant (82).png",
+        "class": "malignant",
+        "dice": 0.5240256398259486,
+        "iou": 0.3550370886958727,
+        "pixel_accuracy": 0.8447723388671875
+      },
+      {
+        "image": "malignant (110).png",
+        "class": "malignant",
+        "dice": 0.08744106300900129,
+        "iou": 0.04571940833706858,
+        "pixel_accuracy": 0.9675140380859375
+      },
+      {
+        "image": "malignant (117).png",
+        "class": "malignant",
+        "dice": 0.6960138648180243,
+        "iou": 0.5337586390217969,
+        "pixel_accuracy": 0.9598541259765625
+      },
+      {
+        "image": "malignant (107).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.8784637451171875
+      },
+      {
+        "image": "malignant (9).png",
+        "class": "malignant",
+        "dice": 0.878068303094984,
+        "iou": 0.7826397146254459,
+        "pixel_accuracy": 0.986053466796875
+      },
+      {
+        "image": "malignant (180).png",
+        "class": "malignant",
+        "dice": 0.3849669883189436,
+        "iou": 0.23836477987421384,
+        "pixel_accuracy": 0.889129638671875
+      },
+      {
+        "image": "malignant (198).png",
+        "class": "malignant",
+        "dice": 0.046219743002291064,
+        "iou": 0.023656571836443357,
+        "pixel_accuracy": 0.707794189453125
+      },
+      {
+        "image": "malignant (164).png",
+        "class": "malignant",
+        "dice": 0.7796166249242907,
+        "iou": 0.6388292735272025,
+        "pixel_accuracy": 0.7945709228515625
+      },
+      {
+        "image": "malignant (175).png",
+        "class": "malignant",
+        "dice": 0.7973656930300628,
+        "iou": 0.6630159213061556,
+        "pixel_accuracy": 0.898590087890625
+      },
+      {
+        "image": "malignant (178).png",
+        "class": "malignant",
+        "dice": 0.0,
+        "iou": 0.0,
+        "pixel_accuracy": 0.8139495849609375
+      },
+      {
+        "image": "malignant (11).png",
+        "class": "malignant",
+        "dice": 0.7109595135696277,
+        "iou": 0.5515416474919466,
+        "pixel_accuracy": 0.9702606201171875
+      },
+      {
+        "image": "malignant (4).png",
+        "class": "malignant",
+        "dice": 0.7427500275664352,
+        "iou": 0.5907735485002631,
+        "pixel_accuracy": 0.9644012451171875
+      },
+      {
+        "image": "malignant (174).png",
+        "class": "malignant",
+        "dice": 0.4656145938902563,
+        "iou": 0.3034534817890168,
+        "pixel_accuracy": 0.9436798095703125
+      },
+      {
+        "image": "malignant (68).png",
+        "class": "malignant",
+        "dice": 0.5301830877278447,
+        "iou": 0.36071369386289565,
+        "pixel_accuracy": 0.8234100341796875
+      },
+      {
+        "image": "malignant (134).png",
+        "class": "malignant",
+        "dice": 0.704225352112676,
+        "iou": 0.5434782608695652,
+        "pixel_accuracy": 0.95770263671875
+      },
+      {
+        "image": "malignant (176).png",
+        "class": "malignant",
+        "dice": 0.2917483126496843,
+        "iou": 0.17078766250318633,
+        "pixel_accuracy": 0.702178955078125
+      }
+    ],
+    "all": {
+      "dice": {
+        "mean": 0.5912903381205796,
+        "std": 0.34761228968464686,
+        "median": 0.7190929455779014,
+        "n": 96
+      },
+      "iou": {
+        "mean": 0.49878148915129245,
+        "std": 0.32797775908175075,
+        "median": 0.5613964483234676,
+        "n": 96
+      },
+      "pixel_accuracy": {
+        "mean": 0.9348781903584799,
+        "std": 0.08418954557308306,
+        "median": 0.9688873291015625,
+        "n": 96
+      }
+    },
+    "benign": {
+      "dice": {
+        "mean": 0.6148961671762756,
+        "std": 0.35487680201557037,
+        "median": 0.7789553368660106,
+        "n": 65
+      },
+      "iou": {
+        "mean": 0.5287418160869796,
+        "std": 0.340506391456594,
+        "median": 0.6379417234965902,
+        "n": 65
+      },
+      "pixel_accuracy": {
+        "mean": 0.9584007850060097,
+        "std": 0.057867046998004774,
+        "median": 0.9853668212890625,
+        "n": 65
+      }
+    },
+    "malignant": {
+      "dice": {
+        "mean": 0.5417942449392817,
+        "std": 0.33201857242831934,
+        "median": 0.704225352112676,
+        "n": 31
+      },
+      "iou": {
+        "mean": 0.43596144880227095,
+        "std": 0.29540689261872477,
+        "median": 0.5434782608695652,
+        "n": 31
+      },
+      "pixel_accuracy": {
+        "mean": 0.8855566209362399,
+        "std": 0.1076509837238904,
+        "median": 0.9371185302734375,
+        "n": 31
+      }
+    }
+  }
+}

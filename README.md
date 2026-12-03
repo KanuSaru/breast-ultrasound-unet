@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/KanuSaru/breast-ultrasound-unet/actions/workflows/tests.yml/badge.svg)](https://github.com/KanuSaru/breast-ultrasound-unet/actions/workflows/tests.yml)
 
+English · [Español](README.es.md)
+
 A U-Net that outlines breast tumors in ultrasound images, trained on the public BUSI dataset. It's the model behind:
 
 - E. F. Donado-Fonseca, book chapter (2024): [doi:10.17081/r.book.2025.01.16118](https://doi.org/10.17081/r.book.2025.01.16118)
@@ -28,11 +30,30 @@ Why those changes matter:
 
 ## Results
 
-| | Published notebook | Re-run |
+Re-run on a Kaggle T4 GPU (Keras 3.13, seed 42). Early stopping chose epoch 38 of 53. Test set: 96 images (65 benign, 31 malignant), never seen during training or model selection.
+
+| | Published notebook | Re-run (test set) |
 | --- | --- | --- |
-| Pixel accuracy | 94.9 % (on the images used for early stopping) | pending |
-| Dice | not measured | pending |
-| IoU | not measured | pending |
+| Pixel accuracy | 94.9 % (on the images used for early stopping) | 93.5 % |
+| Dice, mean ± SD (median) | not measured | 0.59 ± 0.35 (0.72) |
+| IoU, mean ± SD (median) | not measured | 0.50 ± 0.33 (0.56) |
+
+By class, on the test set:
+
+| | n | Dice, mean (median) | IoU, mean (median) | Pixel accuracy |
+| --- | --- | --- | --- | --- |
+| Benign | 65 | 0.61 (0.78) | 0.53 (0.64) | 95.8 % |
+| Malignant | 31 | 0.54 (0.70) | 0.44 (0.54) | 88.6 % |
+
+What the numbers say:
+
+- **Pixel accuracy barely moves; Dice tells a different story.** Under the stricter protocol pixel accuracy is 93.5 %, close to the published 94.9 %. But the mean Dice is 0.59, because the model misses some tumors entirely or almost entirely: 11 of the 96 test images score 0 and 20 score below 0.1, while 39 score 0.8 or more. A blank prediction still gets most pixels right, which is why pixel accuracy hides those misses.
+- **Malignant cases score lower** (mean Dice 0.54 against 0.61 for benign), though the gap is small next to the spread within each class.
+- **The two pixel accuracies aren't strictly comparable.** They come from different splits, and the published one was measured on the images that also chose the stopping epoch.
+
+![Worst, median and best test cases by Dice](results/test_examples.png)
+
+The worst, median and best test images by Dice, chosen automatically. Training curves are in [`results/training_curves.png`](results/training_curves.png), and every per-image score, with the exact split, is in [`results/results.json`](results/results.json).
 
 ## Data
 
@@ -46,9 +67,11 @@ On Kaggle, with a free GPU, using the [Kaggle CLI](https://github.com/Kaggle/kag
 
 ```bash
 kaggle kernels push --accelerator NvidiaTeslaT4   # uploads train.py with kernel-metadata.json and runs it
-kaggle kernels status <user>/busi-unet-clean-protocol
-kaggle kernels output <user>/busi-unet-clean-protocol -p outputs/
+kaggle kernels status erickdonado/busi-u-net-clean-protocol
+kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 ```
+
+To run it under your own account, change `id` in `kernel-metadata.json` to `your-username/busi-u-net-clean-protocol` and use that in the last two commands.
 
 Or locally, with the dataset unpacked and any Keras 3 backend:
 
@@ -57,7 +80,7 @@ pip install -r requirements.txt
 python train.py --data path/to/Dataset_BUSI_with_GT --out outputs/
 ```
 
-It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model.
+It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model. On a CPU it's very slow: the first epoch took about 11 minutes on a Steam Deck's CPU, against about 5 seconds per epoch on the T4.
 
 ## Tests
 
