@@ -9,7 +9,7 @@ A U-Net that outlines breast tumors in ultrasound images, trained on the public 
 - E. F. Donado-Fonseca, book chapter (2024): [doi:10.17081/r.book.2025.01.16118](https://doi.org/10.17081/r.book.2025.01.16118)
 - E. F. Donado-Fonseca, journal article (2026): [doi:10.22490/25394088.10453](https://doi.org/10.22490/25394088.10453)
 
-This repository keeps the published notebook as it was and adds a re-run of the same model under a stricter evaluation, so both sets of numbers can be read side by side.
+This repository keeps the published notebook as it was, adds a re-run of the same model under a stricter evaluation, so both sets of numbers can be read side by side, and then tries to do better on that same protocol.
 
 ## Two versions
 
@@ -55,6 +55,26 @@ What the numbers say:
 
 The worst, median and best test images by Dice, chosen automatically. Training curves are in [`results/training_curves.png`](results/training_curves.png), and every per-image score, with the exact split, is in [`results/results.json`](results/results.json).
 
+## Improving it
+
+The re-run's main weakness is missed tumors, not rough outlines. Two more notebooks attack that on **the same split and test set**, so all the numbers are comparable:
+
+| | [`notebooks/improved.ipynb`](notebooks/improved.ipynb) | [`notebooks/nnunet_baseline.ipynb`](notebooks/nnunet_baseline.ipynb) |
+| --- | --- | --- |
+| Model | U-Net decoder on an EfficientNet-B0 encoder pretrained on ImageNet | [nnU-Net](https://github.com/MIC-DKFZ/nnUNet)'s self-configured 2D U-Net (PyTorch) |
+| Loss | cross-entropy + Dice | nnU-Net's default (cross-entropy + Dice) |
+| Augmentation | horizontal flips, rotation, scaling, shifts, mild elastic warps, brightness/contrast, speckle noise | nnU-Net's default |
+| Input | padded to a square (no stretching), 256×256 | nnU-Net's choice, at native resolution |
+| Optimizer | AdamW, warm-up then cosine decay | nnU-Net's default (SGD, polynomial decay), 250 epochs instead of 1,000 to fit a Kaggle session |
+| Early stopping watches | validation Dice | nnU-Net's final checkpoint |
+| Threshold and post-processing | chosen on the validation set: threshold, keep the largest region, fill holes; predictions averaged with the mirrored image | nnU-Net's default mirroring (along both axes, vertical included, also in training; the improved notebook never flips vertically) |
+
+Both are scored at each image's original resolution against the union of its masks; the re-run above was scored at 256×256. Dice changes little with resolution, but it's worth knowing when comparing.
+
+nnU-Net is there as a yardstick: it's the standard baseline in medical image segmentation and hard to beat. If the improved U-Net gets close to it, the remaining gap is mostly the data. SAM-based models such as MedSAM were left out because they need a box or point prompt for each image, and transformer hybrids (TransUNet, Swin-UNet) rarely beat a well-tuned CNN on a dataset this small.
+
+**Results: not run yet.** Both notebooks have been run end to end on a small fake dataset, and their data, augmentation, post-processing and scoring code is tested, but the numbers on BUSI will be added here after a Kaggle run.
+
 ## Data
 
 [BUSI](https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset): 780 breast ultrasound images from Baheya Hospital (Cairo) with tumor masks drawn by radiologists. Like the original, this uses the benign (437) and malignant (210) images; the normal ones have no tumor to outline. The images aren't included here; download them from Kaggle.
@@ -66,21 +86,21 @@ The worst, median and best test images by Dice, chosen automatically. Training c
 On Kaggle, with a free GPU, using the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli):
 
 ```bash
-kaggle kernels push --accelerator NvidiaTeslaT4   # uploads the notebook with kernel-metadata.json and runs it
+kaggle kernels push -p kaggle/clean_protocol --accelerator NvidiaTeslaT4   # uploads the notebook and runs it
 kaggle kernels status erickdonado/busi-u-net-clean-protocol
 kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 ```
 
-To run it under your own account, change `id` in `kernel-metadata.json` to `your-username/busi-u-net-clean-protocol` and use that in the last two commands.
+Each notebook has its own folder in `kaggle/` with its `kernel-metadata.json`: `clean_protocol` (`busi-u-net-clean-protocol`), `improved` (`busi-u-net-improved`) and `nnunet_baseline` (`busi-nnu-net-baseline`). The last two need internet on, which their metadata asks for, to download the ImageNet weights and to install nnU-Net. To run them under your own account, change `id` in the metadata to `your-username/...` and use that in the last two commands.
 
-Or locally, with the dataset unpacked and any Keras 3 backend: set `DATA` in the notebook's *Settings* cell, then run every cell.
+Or locally, with the dataset unpacked and any Keras 3 backend (PyTorch for nnU-Net): set `DATA` in the notebook's *Settings* cell, then run every cell.
 
 ```bash
 pip install -r requirements.txt
 jupyter lab notebooks/clean_protocol.ipynb
 ```
 
-The notebook walks through the protocol step by step, like the original. It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model. On a CPU it's very slow: the first epoch took about 11 minutes on a Steam Deck's CPU, against about 5 seconds per epoch on the T4.
+Each notebook walks through its method step by step, like the original. The clean-protocol one writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model; the improved one writes the same files with an `improved_` prefix, and the nnU-Net one writes `nnunet_results.json` and `nnunet_test_examples.png` (its checkpoints stay in its temporary work folder). On a CPU it's very slow: the first epoch took about 11 minutes on a Steam Deck's CPU, against about 5 seconds per epoch on the T4.
 
 ## Tests
 
@@ -89,7 +109,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-They run the notebook's own code (its cells tagged `library`) and check the parts that don't need a GPU on a small fake dataset: that every image is found with all of its masks, that the split is stratified, complete, has no overlap and doesn't depend on file order, that masks are merged, and that Dice and IoU give the right values.
+They run the notebooks' own code (their cells tagged `library`) and check the parts that don't need a GPU on a small fake dataset: that every image is found with all of its masks, that the split is stratified, complete, has no overlap, doesn't depend on file order and is the same in all three notebooks, that masks are merged, that Dice and IoU give the right values, that padding is undone back to the original size, that test-time flipping is undone along the right axis, that augmentation keeps each image aligned with its mask, that post-processing and the threshold choice work, and that the nnU-Net export has the right files and labels.
 
 ## License
 
