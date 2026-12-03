@@ -13,7 +13,7 @@ Este repositorio conserva el notebook publicado tal como estaba y agrega una nue
 
 ## Dos versiones
 
-| | Notebook publicado ([`notebooks/original.ipynb`](notebooks/original.ipynb)) | Nueva ejecución ([`train.py`](train.py)) |
+| | Notebook publicado ([`notebooks/original.ipynb`](notebooks/original.ipynb)) | Nueva ejecución ([`notebooks/clean_protocol.ipynb`](notebooks/clean_protocol.ipynb)) |
 | --- | --- | --- |
 | Modelo | U-Net, 16 filtros base, average pooling, dropout 0.1, entrada de 256×256 | igual |
 | Entrenamiento | Adam, entropía cruzada binaria, hasta 75 épocas, parada temprana tras 15 sin mejora | igual |
@@ -66,21 +66,21 @@ La peor, la mediana y la mejor imagen de prueba según Dice, elegidas automátic
 En Kaggle, con una GPU gratuita, usando el [CLI de Kaggle](https://github.com/Kaggle/kaggle-cli):
 
 ```bash
-kaggle kernels push --accelerator NvidiaTeslaT4   # sube train.py con kernel-metadata.json y lo ejecuta
+kaggle kernels push --accelerator NvidiaTeslaT4   # sube el notebook con kernel-metadata.json y lo ejecuta
 kaggle kernels status erickdonado/busi-u-net-clean-protocol
 kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 ```
 
 Para correrlo con tu propia cuenta, cambia `id` en `kernel-metadata.json` a `tu-usuario/busi-u-net-clean-protocol` y úsalo en los dos últimos comandos.
 
-O localmente, con el conjunto descomprimido y cualquier backend de Keras 3:
+O localmente, con el conjunto descomprimido y cualquier backend de Keras 3: pon la ruta en `DATA`, en la celda *Settings* del notebook, y ejecuta todas las celdas.
 
 ```bash
 pip install -r requirements.txt
-python train.py --data ruta/a/Dataset_BUSI_with_GT --out outputs/
+jupyter lab notebooks/clean_protocol.ipynb
 ```
 
-Escribe `results.json` (cada métrica, por imagen y por clase, y qué imágenes fueron a cada parte de la división), `history.json`, `training_curves.png`, `test_examples.png` (el mejor, el mediano y el peor caso de prueba según Dice, para que los ejemplos no sean escogidos a mano) y el modelo entrenado. En CPU es muy lento: en la CPU de un Steam Deck la primera época tardó unos 11 minutos, frente a unos 5 segundos por época en la T4.
+El notebook recorre el protocolo paso a paso, como el original. Escribe `results.json` (cada métrica, por imagen y por clase, y qué imágenes fueron a cada parte de la división), `history.json`, `training_curves.png`, `test_examples.png` (el mejor, el mediano y el peor caso de prueba según Dice, para que los ejemplos no sean escogidos a mano) y el modelo entrenado. En CPU es muy lento: en la CPU de un Steam Deck la primera época tardó unos 11 minutos, frente a unos 5 segundos por época en la T4.
 
 ## Pruebas
 
@@ -89,7 +89,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-Revisan, con un conjunto falso pequeño, las partes que no necesitan GPU: que se encuentre cada imagen con todas sus máscaras, que la división esté estratificada, completa, sin solapamiento y que no dependa del orden de los archivos, que las máscaras se unan, y que Dice e IoU den los valores correctos.
+Ejecutan el código del propio notebook (sus celdas marcadas `library`) y revisan, con un conjunto falso pequeño, las partes que no necesitan GPU: que se encuentre cada imagen con todas sus máscaras, que la división esté estratificada, completa, sin solapamiento y que no dependa del orden de los archivos, que las máscaras se unan, y que Dice e IoU den los valores correctos.
 
 ## Licencia
 

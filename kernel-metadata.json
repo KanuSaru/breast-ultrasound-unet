@@ -1,13 +1,15 @@
 {
   "id": "erickdonado/busi-u-net-clean-protocol",
   "title": "BUSI U-Net: clean protocol",
-  "code_file": "train.py",
+  "code_file": "notebooks/clean_protocol.ipynb",
   "language": "python",
-  "kernel_type": "script",
+  "kernel_type": "notebook",
   "is_private": true,
   "enable_gpu": true,
   "enable_internet": false,
-  "dataset_sources": ["aryashah2k/breast-ultrasound-images-dataset"],
+  "dataset_sources": [
+    "aryashah2k/breast-ultrasound-images-dataset"
+  ],
   "competition_sources": [],
   "kernel_sources": []
 }

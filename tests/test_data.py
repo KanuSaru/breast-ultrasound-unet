@@ -1,14 +1,30 @@
-"""The parts of the protocol that don't need a GPU: finding cases, splitting, masks and metrics."""
+"""The parts of the protocol that don't need a GPU: finding cases, splitting, masks and metrics.
+
+They run the code straight from notebooks/clean_protocol.ipynb, so the notebook is what gets tested.
+"""
+import json
 import random
-import sys
 from pathlib import Path
 
 import cv2
 import numpy as np
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from train import dice, evaluate, find_cases, iou, load_image, load_mask, split_cases  # noqa: E402
+NOTEBOOK = Path(__file__).resolve().parent.parent / "notebooks" / "clean_protocol.ipynb"
+
+
+def load_library(path=NOTEBOOK) -> dict:
+    """Runs the notebook's cells tagged "library" (imports, data and metrics; no Keras) and returns what they define."""
+    namespace = {"__name__": "clean_protocol"}
+    for cell in json.loads(path.read_text(encoding="utf-8"))["cells"]:
+        if cell["cell_type"] == "code" and "library" in cell["metadata"].get("tags", []):
+            exec(compile("".join(cell["source"]), str(path), "exec"), namespace)
+    return namespace
+
+
+lib = load_library()
+dice, evaluate, find_cases, iou = lib["dice"], lib["evaluate"], lib["find_cases"], lib["iou"]
+load_image, load_mask, split_cases = lib["load_image"], lib["load_mask"], lib["split_cases"]
 
 
 def square(size, x0, y0, x1, y1):
@@ -104,3 +120,9 @@ def test_evaluate_reports_per_class():
     assert r["benign"]["dice"]["mean"] == pytest.approx(5 / 6)
     assert r["malignant"]["dice"]["n"] == 1
     assert r["all"]["pixel_accuracy"]["mean"] == pytest.approx((1 + 0.75 + 0.5) / 3)
+
+
+def test_library_cells_do_not_need_keras():
+    assert "keras" not in "".join(
+        "".join(c["source"]) for c in json.loads(NOTEBOOK.read_text(encoding="utf-8"))["cells"]
+        if "library" in c["metadata"].get("tags", []))

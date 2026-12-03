@@ -13,7 +13,7 @@ This repository keeps the published notebook as it was and adds a re-run of the 
 
 ## Two versions
 
-| | Published notebook ([`notebooks/original.ipynb`](notebooks/original.ipynb)) | Re-run ([`train.py`](train.py)) |
+| | Published notebook ([`notebooks/original.ipynb`](notebooks/original.ipynb)) | Re-run ([`notebooks/clean_protocol.ipynb`](notebooks/clean_protocol.ipynb)) |
 | --- | --- | --- |
 | Model | U-Net, 16 base filters, average pooling, dropout 0.1, 256×256 input | same |
 | Training | Adam, binary cross-entropy, up to 75 epochs, early stopping after 15 without improvement | same |
@@ -66,21 +66,21 @@ The worst, median and best test images by Dice, chosen automatically. Training c
 On Kaggle, with a free GPU, using the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli):
 
 ```bash
-kaggle kernels push --accelerator NvidiaTeslaT4   # uploads train.py with kernel-metadata.json and runs it
+kaggle kernels push --accelerator NvidiaTeslaT4   # uploads the notebook with kernel-metadata.json and runs it
 kaggle kernels status erickdonado/busi-u-net-clean-protocol
 kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 ```
 
 To run it under your own account, change `id` in `kernel-metadata.json` to `your-username/busi-u-net-clean-protocol` and use that in the last two commands.
 
-Or locally, with the dataset unpacked and any Keras 3 backend:
+Or locally, with the dataset unpacked and any Keras 3 backend: set `DATA` in the notebook's *Settings* cell, then run every cell.
 
 ```bash
 pip install -r requirements.txt
-python train.py --data path/to/Dataset_BUSI_with_GT --out outputs/
+jupyter lab notebooks/clean_protocol.ipynb
 ```
 
-It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model. On a CPU it's very slow: the first epoch took about 11 minutes on a Steam Deck's CPU, against about 5 seconds per epoch on the T4.
+The notebook walks through the protocol step by step, like the original. It writes `results.json` (every metric, per image and per class, and which images went into each split), `history.json`, `training_curves.png`, `test_examples.png` (the best, median and worst test cases by Dice, so the examples aren't hand-picked) and the trained model. On a CPU it's very slow: the first epoch took about 11 minutes on a Steam Deck's CPU, against about 5 seconds per epoch on the T4.
 
 ## Tests
 
@@ -89,7 +89,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-They check the parts that don't need a GPU on a small fake dataset: that every image is found with all of its masks, that the split is stratified, complete, has no overlap and doesn't depend on file order, that masks are merged, and that Dice and IoU give the right values.
+They run the notebook's own code (its cells tagged `library`) and check the parts that don't need a GPU on a small fake dataset: that every image is found with all of its masks, that the split is stratified, complete, has no overlap and doesn't depend on file order, that masks are merged, and that Dice and IoU give the right values.
 
 ## License
 
