@@ -60,7 +60,7 @@ La debilidad principal de la nueva ejecución son los tumores que no encuentra, 
 | Pérdida | entropía cruzada + Dice | la de nnU-Net (entropía cruzada + Dice) |
 | Aumento de datos | volteos horizontales, rotación, escala, desplazamientos, deformaciones elásticas suaves, brillo/contraste, ruido speckle | el de nnU-Net |
 | Entrada | rellenada a un cuadrado (sin estirar), 256×256 | la que elige nnU-Net, a resolución nativa |
-| Optimizador | AdamW, calentamiento y luego decaimiento coseno | el de nnU-Net (SGD, decaimiento polinomial), 250 épocas en vez de 1.000 para caber en una sesión de Kaggle |
+| Optimizador | AdamW, calentamiento y luego decaimiento coseno | el de nnU-Net (SGD, decaimiento polinomial), 180 épocas en vez de 1.000 para caber en una sesión de Kaggle (250 pasaron su límite de 12 horas) |
 | La parada temprana mira | el Dice de validación | el checkpoint final de nnU-Net |
 | Umbral y posprocesamiento | elegidos en validación: umbral, quedarse con la región más grande, rellenar huecos; predicciones promediadas con la imagen reflejada | el reflejo por defecto de nnU-Net (en ambos ejes, incluido el vertical, también al entrenar; el notebook mejorado nunca voltea verticalmente) |
 

@@ -60,7 +60,7 @@ The re-run's main weakness is missed tumors, not rough outlines. Two more notebo
 | Loss | cross-entropy + Dice | nnU-Net's default (cross-entropy + Dice) |
 | Augmentation | horizontal flips, rotation, scaling, shifts, mild elastic warps, brightness/contrast, speckle noise | nnU-Net's default |
 | Input | padded to a square (no stretching), 256×256 | nnU-Net's choice, at native resolution |
-| Optimizer | AdamW, warm-up then cosine decay | nnU-Net's default (SGD, polynomial decay), 250 epochs instead of 1,000 to fit a Kaggle session |
+| Optimizer | AdamW, warm-up then cosine decay | nnU-Net's default (SGD, polynomial decay), 180 epochs instead of 1,000 to fit a Kaggle session (250 ran past its 12-hour limit) |
 | Early stopping watches | validation Dice | nnU-Net's final checkpoint |
 | Threshold and post-processing | chosen on the validation set: threshold, keep the largest region, fill holes; predictions averaged with the mirrored image | nnU-Net's default mirroring (along both axes, vertical included, also in training; the improved notebook never flips vertically) |
 
