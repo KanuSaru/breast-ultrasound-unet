@@ -4,3 +4,4 @@ tensorflow  # or another Keras backend, e.g. KERAS_BACKEND=jax with jax[cpu]
 numpy
 opencv-python-headless
 matplotlib
+jupyterlab  # to run the notebook locally
