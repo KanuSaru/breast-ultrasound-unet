@@ -60,7 +60,7 @@ La debilidad principal de la nueva ejecución son los tumores que no encuentra, 
 | Pérdida | entropía cruzada + Dice | la de nnU-Net (entropía cruzada + Dice) |
 | Aumento de datos | volteos horizontales, rotación, escala, desplazamientos, deformaciones elásticas suaves, brillo/contraste, ruido speckle | el de nnU-Net |
 | Entrada | rellenada a un cuadrado (sin estirar), 256×256 | la que elige nnU-Net, a resolución nativa |
-| Optimizador | AdamW, calentamiento y luego decaimiento coseno | el de nnU-Net (SGD, decaimiento polinomial), 250 épocas en vez de 1.000 para caber en una sesión de Kaggle |
+| Optimizador | AdamW, calentamiento y luego decaimiento coseno | el de nnU-Net (SGD, decaimiento polinomial), 180 épocas en vez de 1.000 para caber en una sesión de Kaggle (250 pasaron su límite de 12 horas) |
 | La parada temprana mira | el Dice de validación | el checkpoint final de nnU-Net |
 | Umbral y posprocesamiento | elegidos en validación: umbral, quedarse con la región más grande, rellenar huecos; predicciones promediadas con la imagen reflejada | el reflejo por defecto de nnU-Net (en ambos ejes, incluido el vertical, también al entrenar; el notebook mejorado nunca voltea verticalmente) |
 
@@ -70,30 +70,36 @@ nnU-Net sirve de vara de medir: es la referencia estándar en segmentación de i
 
 ### Resultados
 
-El mismo conjunto de prueba, tres ejecuciones de entrenamiento de cada uno (`python results/summarize.py` rehace estas tablas a partir de los archivos en `results/`):
+El mismo conjunto de prueba: tres ejecuciones de entrenamiento de cada U-Net y una de nnU-Net, que tarda unas 10 horas (`python results/summarize.py` rehace estas tablas a partir de los archivos en `results/`):
 
 | Prueba, 96 imágenes | Dice, media | Dice, mediana | IoU, media | Exactitud por píxel | Dice 0 | Dice bajo 0.1 | Dice 0.8 o más |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Protocolo limpio | 0.65 ± 0.03 | 0.76 ± 0.05 | 0.55 ± 0.04 | 93.8 % ± 0.3 | 4–7 | 7–12 | 40–50 |
 | Mejorado | **0.79 ± 0.00** | **0.91 ± 0.00** | **0.72 ± 0.00** | 95.6 % ± 0.2 | 3–5 | 5–7 | 72–73 |
-| nnU-Net | aún corriendo | | | | | | |
+| nnU-Net (1 ejecución) | 0.77 | 0.90 | 0.69 | 94.6 % | 3 | 7 | 70 |
 
 | Dice medio en prueba | Benigno (65) | Maligno (31) |
 | --- | --- | --- |
 | Protocolo limpio | 0.68 ± 0.04 | 0.61 ± 0.02 |
 | Mejorado | 0.83 ± 0.00 | 0.71 ± 0.00 |
+| nnU-Net (1 ejecución) | 0.80 | 0.71 |
 
 Qué dicen los números:
 
 - **El modelo mejorado es claramente mejor y mucho más estable.** El Dice medio pasa de 0.65 a 0.79, la mediana de 0.76 a 0.91, y cerca de tres cuartas partes de las imágenes de prueba llegan ahora a 0.8 o más. Sus tres ejecuciones sacaron 0.790, 0.793 y 0.793, frente a un rango de 0.62 a 0.69 del protocolo limpio.
+- **La U-Net mejorada está a la altura de nnU-Net.** El Dice de nnU-Net en prueba es 0.77 (mediana 0.90), frente a 0.79 del modelo mejorado, con el mismo puntaje en tumores malignos (0.71) y uno algo menor en benignos (0.80 frente a 0.83). nnU-Net corrió una sola vez, 180 épocas en vez de sus 1.000 habituales, así que probablemente queda un poco por debajo de lo que puede dar; aun así, el modelo mejorado rinde casi igual que la referencia estándar, y los errores que quedan parecen venir más de los datos que del método.
 - **Casi toda la mejora viene del modelo y el entrenamiento, no del posprocesamiento.** Elegir el umbral, quedarse con la región más grande y rellenar huecos subió el Dice de validación solo de 0.794 a 0.796 en la ejecución con semilla 42.
-- **Todavía se escapan algunos tumores.** Entre 3 y 5 imágenes de prueba por ejecución siguen sacando 0, y una de ellas, benign (422), saca 0 en todas las ejecuciones de ambos modelos.
+- **Todavía se escapan algunos tumores.** Entre 3 y 5 imágenes de prueba por ejecución siguen sacando 0, y una de ellas, benign (422), saca 0 en todas las ejecuciones de todos los modelos, nnU-Net incluido.
 - **Los tumores malignos siguen siendo más difíciles** (0.71 frente a 0.83 en los benignos).
 - El modelo mejorado se evalúa a la resolución original de cada imagen y el protocolo limpio a 256×256; Dice cambia poco con la resolución, así que eso no explica la diferencia.
 
 ![Peor, mediano y mejor caso de prueba según Dice, modelo mejorado](results/improved/test_examples.png)
 
 Las curvas de entrenamiento están en [`results/improved/training_curves.png`](results/improved/training_curves.png), y los puntajes por imagen y la configuración elegida de cada ejecución, en [`results/improved/`](results/improved/).
+
+![Peor, mediano y mejor caso de prueba según Dice, nnU-Net](results/nnunet_baseline/test_examples.png)
+
+Los puntajes por imagen de nnU-Net están en [`results/nnunet_baseline/`](results/nnunet_baseline/).
 
 ## Datos
 
@@ -113,7 +119,7 @@ kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 
 Cada notebook tiene su carpeta en `kaggle/` con su `kernel-metadata.json`: `clean_protocol` (`busi-u-net-clean-protocol`), `improved` (`busi-u-net-improved`) y `nnunet_baseline` (`busi-nnu-net-baseline`). Los dos últimos necesitan internet, que su metadata pide, para descargar los pesos de ImageNet e instalar nnU-Net. Para correrlos con tu propia cuenta, cambia `id` en la metadata a `tu-usuario/...` y úsalo en los dos últimos comandos.
 
-En los dos notebooks de U-Net, `SEED` fija la división y `TRAINING_SEED` (42 si no se cambia) fija los pesos iniciales, el barajado y el aumento de datos; las tres ejecuciones de arriba solo cambiaron `TRAINING_SEED`. En GPU la misma semilla no da exactamente el mismo resultado dos veces, así que elige una ejecución más que reproducirla. El notebook publicado también corre en Kaggle, sin cambios salvo que busca la carpeta del conjunto: [Breast Cancer Segmentation USB original](https://www.kaggle.com/code/erickdonado/breast-cancer-segmentation-usb-original).
+En los dos notebooks de U-Net, `SEED` fija la división y `TRAINING_SEED` (42 si no se cambia) fija los pesos iniciales, el barajado y el aumento de datos; las tres ejecuciones de arriba solo cambiaron `TRAINING_SEED`. En GPU la misma semilla no da exactamente el mismo resultado dos veces, así que elige una ejecución más que reproducirla. El notebook publicado también corre en Kaggle, sin cambios salvo que busca la carpeta del conjunto: [Breast Cancer Segmentation USB original](https://www.kaggle.com/code/erickdonado/breast-cancer-segmentation-usb-original). El notebook mejorado también es público en Kaggle, con sus resultados: [BUSI U-Net: improved](https://www.kaggle.com/code/erickdonado/busi-u-net-improved).
 
 O localmente, con el conjunto descomprimido y cualquier backend de Keras 3 (PyTorch para nnU-Net): pon la ruta en `DATA`, en la celda *Settings* del notebook, y ejecuta todas las celdas.
 

@@ -60,7 +60,7 @@ The re-run's main weakness is missed tumors, not rough outlines. Two more notebo
 | Loss | cross-entropy + Dice | nnU-Net's default (cross-entropy + Dice) |
 | Augmentation | horizontal flips, rotation, scaling, shifts, mild elastic warps, brightness/contrast, speckle noise | nnU-Net's default |
 | Input | padded to a square (no stretching), 256×256 | nnU-Net's choice, at native resolution |
-| Optimizer | AdamW, warm-up then cosine decay | nnU-Net's default (SGD, polynomial decay), 250 epochs instead of 1,000 to fit a Kaggle session |
+| Optimizer | AdamW, warm-up then cosine decay | nnU-Net's default (SGD, polynomial decay), 180 epochs instead of 1,000 to fit a Kaggle session (250 ran past its 12-hour limit) |
 | Early stopping watches | validation Dice | nnU-Net's final checkpoint |
 | Threshold and post-processing | chosen on the validation set: threshold, keep the largest region, fill holes; predictions averaged with the mirrored image | nnU-Net's default mirroring (along both axes, vertical included, also in training; the improved notebook never flips vertically) |
 
@@ -70,30 +70,36 @@ nnU-Net is there as a yardstick: it's the standard baseline in medical image seg
 
 ### Results
 
-The same test set, three training runs each (`python results/summarize.py` rebuilds these tables from the files in `results/`):
+The same test set: three training runs of each U-Net and one of nnU-Net, which takes about 10 hours (`python results/summarize.py` rebuilds these tables from the files in `results/`):
 
 | Test set, 96 images | Dice, mean | Dice, median | IoU, mean | Pixel accuracy | Dice 0 | Dice below 0.1 | Dice 0.8 or more |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Clean protocol | 0.65 ± 0.03 | 0.76 ± 0.05 | 0.55 ± 0.04 | 93.8 % ± 0.3 | 4–7 | 7–12 | 40–50 |
 | Improved | **0.79 ± 0.00** | **0.91 ± 0.00** | **0.72 ± 0.00** | 95.6 % ± 0.2 | 3–5 | 5–7 | 72–73 |
-| nnU-Net | still running | | | | | | |
+| nnU-Net (1 run) | 0.77 | 0.90 | 0.69 | 94.6 % | 3 | 7 | 70 |
 
 | Test-set Dice, mean | Benign (65) | Malignant (31) |
 | --- | --- | --- |
 | Clean protocol | 0.68 ± 0.04 | 0.61 ± 0.02 |
 | Improved | 0.83 ± 0.00 | 0.71 ± 0.00 |
+| nnU-Net (1 run) | 0.80 | 0.71 |
 
 What the numbers say:
 
 - **The improved model is clearly better and far more stable.** Mean Dice goes from 0.65 to 0.79, the median from 0.76 to 0.91, and about three quarters of the test images now score 0.8 or more. Its three runs scored 0.790, 0.793 and 0.793, against a spread of 0.62 to 0.69 for the clean protocol.
+- **The improved U-Net holds its own against nnU-Net.** nnU-Net's test Dice is 0.77 (median 0.90), against 0.79 for the improved model, with the same score on malignant tumors (0.71) and a slightly lower one on benign ones (0.80 against 0.83). nnU-Net ran once, for 180 epochs instead of its usual 1,000, so it is probably a little short of its best; still, the improved model is about as good as the standard baseline, and the remaining errors look more like the data than the method.
 - **Most of the gain comes from the model and training, not post-processing.** Choosing the threshold, keeping the largest region and filling holes raised validation Dice only from 0.794 to 0.796 in the seed-42 run.
-- **Some tumors are still missed.** 3 to 5 test images per run still score 0, and one of them, benign (422), scores 0 in every run of both models.
+- **Some tumors are still missed.** 3 to 5 test images per run still score 0, and one of them, benign (422), scores 0 in every run of every model, nnU-Net included.
 - **Malignant tumors stay harder** (0.71 against 0.83 for benign).
 - The improved model is scored at each image's original resolution and the clean protocol at 256×256; Dice changes little with resolution, so this doesn't explain the gap.
 
 ![Worst, median and best test cases by Dice, improved model](results/improved/test_examples.png)
 
 Training curves are in [`results/improved/training_curves.png`](results/improved/training_curves.png), and every run's per-image scores and chosen settings are in [`results/improved/`](results/improved/).
+
+![Worst, median and best test cases by Dice, nnU-Net](results/nnunet_baseline/test_examples.png)
+
+nnU-Net's per-image scores are in [`results/nnunet_baseline/`](results/nnunet_baseline/).
 
 ## Data
 
@@ -113,7 +119,7 @@ kaggle kernels output erickdonado/busi-u-net-clean-protocol -p outputs/
 
 Each notebook has its own folder in `kaggle/` with its `kernel-metadata.json`: `clean_protocol` (`busi-u-net-clean-protocol`), `improved` (`busi-u-net-improved`) and `nnunet_baseline` (`busi-nnu-net-baseline`). The last two need internet on, which their metadata asks for, to download the ImageNet weights and to install nnU-Net. To run them under your own account, change `id` in the metadata to `your-username/...` and use that in the last two commands.
 
-In both U-Net notebooks `SEED` fixes the split and `TRAINING_SEED` (42 unless changed) sets the starting weights, shuffling and augmentation; the three runs above changed only `TRAINING_SEED`. On a GPU the same seed doesn't give exactly the same result twice, so it picks a run rather than reproducing one. The published notebook also runs on Kaggle, unchanged except for finding the dataset folder: [Breast Cancer Segmentation USB original](https://www.kaggle.com/code/erickdonado/breast-cancer-segmentation-usb-original).
+In both U-Net notebooks `SEED` fixes the split and `TRAINING_SEED` (42 unless changed) sets the starting weights, shuffling and augmentation; the three runs above changed only `TRAINING_SEED`. On a GPU the same seed doesn't give exactly the same result twice, so it picks a run rather than reproducing one. The published notebook also runs on Kaggle, unchanged except for finding the dataset folder: [Breast Cancer Segmentation USB original](https://www.kaggle.com/code/erickdonado/breast-cancer-segmentation-usb-original). The improved notebook is public on Kaggle too, with its outputs: [BUSI U-Net: improved](https://www.kaggle.com/code/erickdonado/busi-u-net-improved).
 
 Or locally, with the dataset unpacked and any Keras 3 backend (PyTorch for nnU-Net): set `DATA` in the notebook's *Settings* cell, then run every cell.
 
