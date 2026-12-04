@@ -1,0 +1,15 @@
+{
+  "id": "erickdonado/busi-u-net-improved",
+  "title": "BUSI U-Net: improved",
+  "code_file": "../../notebooks/improved.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "aryashah2k/breast-ultrasound-images-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

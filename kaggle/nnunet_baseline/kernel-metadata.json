@@ -1,12 +1,12 @@
 {
-  "id": "erickdonado/busi-u-net-clean-protocol",
-  "title": "BUSI U-Net: clean protocol",
-  "code_file": "notebooks/clean_protocol.ipynb",
+  "id": "erickdonado/busi-nnu-net-baseline",
+  "title": "BUSI nnU-Net baseline",
+  "code_file": "../../notebooks/nnunet_baseline.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": true,
   "enable_gpu": true,
-  "enable_internet": false,
+  "enable_internet": true,
   "dataset_sources": [
     "aryashah2k/breast-ultrasound-images-dataset"
   ],
